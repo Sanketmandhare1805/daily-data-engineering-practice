@@ -1,3 +1,7 @@
+# Given an array of integers nums and an integer target, return the indices of the two numbers such that their sum is equal to the target.
+#You may assume that each input has exactly one solution, and you cannot use the same element twice.
+#You can return the answer in any order.
+
 def two_sum(nums, target):
     seen = {}
 
