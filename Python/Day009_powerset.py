@@ -15,3 +15,9 @@ for elem in a:
     for subset in powerset:
         powerset = powerset + [subset + [elem]]
 print(powerset)
+
+#or another method
+from itertools import chain, combinations
+def powerset(iterable):
+    s = list(iterable)
+    return list(chain.from_iterable(combinations(s, r) for r in range(len(s) + 1)))
